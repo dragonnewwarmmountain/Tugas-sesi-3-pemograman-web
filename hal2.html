@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/submit" method="post">
+        <fieldset>
+            <legend>Formulir Pemesanan Kendaraan</legend>
+            <label for="nama">Nama Pemesan:</label> <br>
+            <input type="text" id="nama" name="nama" required> <br><br>
+
+            <label for="alamat">Alamat Pengiriman:</label><br>
+            <textarea id="alamat" name="alamat" required></textarea><br><br>
+
+            <label for="telp">Nomor Telepon:</label><br>
+            <input type="tel" id="telp" name="telp" required><br><br>
+
+            <label for="tanggal">Tanggal Sewa:</label>
+            <input type="date" id="tanggal" name="tanggal"
+            required> <br><br>
+
+            <label for="tgl_sewa">Tanggal Sewa:</label><br>
+            <input type="date" id="tgl_sewa" name="tgl_sewa" required><br><br>
+
+            <label for="kendaraan">Jenis Kendaraan:</label><br>
+            <select id="kendaraan" name="kendaraan">
+                <option value="mobil">Mobil</option>
+                <option value="motor">Motor</option>
+            </select><br><br>
+            
+            <label for="asuransi">Asuransi Tambahan:</label><br>
+            <input type="checkbox" id="asuransi"
+            name="asuransi"><br><br>
+
+            <label for="catatan">Catatan Khusus:</label><br>
+            <textarea id="catatan" name="catatan"></textarea><br><br>
+
+        <button type="submit">Kirim</button>
+        </fieldset>
+</form>
+    <br />
+    <p>Kembali ||<a href="index.html">home page</a>||</p>
+</body>
+</html>
